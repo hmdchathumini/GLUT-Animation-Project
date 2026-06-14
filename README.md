@@ -1,2 +1,1 @@
-# GLUT-Animation-Project
-An OpenGL/GLUT-based 2D animated world featuring a river adventure scene with dynamic weather, day-night transitions, water reflections, moving objects, and multiple graphics transformations.
+This project is a computer graphics animation developed using C++, OpenGL, and GLUT. It demonstrates fundamental graphics concepts such as translation, rotation, scaling, shearing, and reflection through an interactive animated environment containing rivers, boats, forests, a city skyline, a ferris wheel, weather effects, wildlife, and a realistic day-night cycle
